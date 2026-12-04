@@ -8,6 +8,7 @@ locals {
     "servicenetworking.googleapis.com",
     "compute.googleapis.com",
     "billingbudgets.googleapis.com",
+    "monitoring.googleapis.com",
     "iam.googleapis.com",
     "cloudresourcemanager.googleapis.com",
     "iamcredentials.googleapis.com",
