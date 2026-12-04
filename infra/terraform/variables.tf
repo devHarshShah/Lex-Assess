@@ -21,9 +21,14 @@ variable "billing_account_id" {
 }
 
 variable "budget_amount_inr" {
-  description = "Monthly budget ceiling in INR, alerted on at 50/80/100%"
+  description = "Monthly budget ceiling in INR, alerted on at 50/80/100% actual and 100% forecasted"
   type        = number
   default     = 5000
+}
+
+variable "budget_alert_email" {
+  description = "Inbox that receives budget alerts (in addition to billing account admins)"
+  type        = string
 }
 
 variable "sql_instance_name" {
